@@ -7,7 +7,7 @@ risk of depression and anxiety among adolescents in Kenya using machine learning
 This tool is intended for **research and educational demonstration only**.
 It is **not a clinical diagnostic system**.
 
-## Features
+## 🧠 Features
 - Individual-level risk prediction (Depression & Anxiety)
 - Explainable AI using SHAP
 - User-friendly interface for adolescent contexts
